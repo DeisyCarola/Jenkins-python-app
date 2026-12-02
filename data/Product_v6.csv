@@ -1,0 +1,7 @@
+partNumber,description,status,unitOfMeasure
+P-100,Tornillo 1/2,ACTIVE,EA
+P-101,Tuerca 1/2,INACTIVE,EA
+P-102,Lamina acero,ACTIVE,KG
+P-103,Cable cobre,INACTIVE,M
+P-104,Pintura blanca,ACTIVE,L
+P-105,Llave inglesa,INACTIVE,EA

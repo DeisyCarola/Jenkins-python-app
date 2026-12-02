@@ -1,0 +1,6 @@
+orderIdentifier,buyer.organizationIdentifier,vendor.organizationIdentifier,orderDate,totalValue,currency
+PO-1,ORG-001,ORG-003,2026-01-10,1500.00,USD
+PO-2,ORG-002,ORG-005,2026-01-12,820.25,USD
+PO-3,ORG-001,ORG-005,2026-02-01,2250.50,USD
+PO-4,ORG-002,ORG-003,2026-02-15,410.00,USD
+PO-5,ORG-003,ORG-005,2026-03-03,999.99,USD

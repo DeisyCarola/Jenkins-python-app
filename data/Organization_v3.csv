@@ -1,0 +1,6 @@
+organizationIdentifier,name,type,city,country
+ORG-001,Acme Retail,BUYER,Monterrey,MX
+ORG-002,Global Foods,BUYER,Guadalajara,MX
+ORG-003,Tech Parts,SUPPLIER,Austin,US
+ORG-004,Andes Logistics,CARRIER,Lima,PE
+ORG-005,Nordic Steel,SUPPLIER,Oslo,NO
