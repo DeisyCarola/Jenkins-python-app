@@ -7,3 +7,5 @@ Ejercicio U4_8 Agentes en Jenkins. Script en Python con funciones sobre los dato
 - `total_compras(comprador)` – total de compras (`totalValue`) de un comprador (`buyer.organizationIdentifier`) en `Order_v3.csv`.
 
 Ejecutar: `python operaciones.py` · Probar: `python -m pytest`
+
+Pipeline ejecutado en el nodo Agente-python (contenedor Docker python-agent).
